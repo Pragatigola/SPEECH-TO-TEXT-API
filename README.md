@@ -49,3 +49,6 @@ Files that matter:
 - After you click Stop there is a short wait while the last segment finishes, then it is saved.
 - Pick the language on the page before you start: "हिंदी + English (mixed)" (`hi-IN`, `codemix`) keeps Hindi in Devanagari and English words in English. "English only" (`en-IN`) is best for fully English sentences.
 - Auto-detect is not used: it can return other Indian scripts such as Punjabi.
+=======
+# SPEECH-TO-TEXT-API
+>>>>>>> af93974c85aeb1e5e9ea926cd886508e800f58f9
